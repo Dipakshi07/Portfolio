@@ -1,0 +1,127 @@
+/* ===== Education Section ===== */
+.education {
+  min-height: 100vh;
+  padding: 80px 10%;
+  background: transparent; /* perfect for your 3D background */
+  color: #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.education-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 50px;
+  color: #f9fafb;
+  position: relative;
+}
+
+.education-title::after {
+  content: "";
+  width: 50%;
+  height: 4px;
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 10px;
+}
+
+/* Timeline Container */
+.education-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  width: 100%;
+}
+
+.education-timeline::before {
+  content: "";
+  position: absolute;
+  left: 20px;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, #38bdf8, #a855f7);
+  border-radius: 2px;
+}
+
+/* Each card */
+.education-card {
+  position: relative;
+  padding-left: 60px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateX(10px);
+  box-shadow: 0 15px 30px rgba(56, 189, 248, 0.25);
+}
+
+/* Dot */
+.education-dot {
+  position: absolute;
+  left: 12px;
+  top: 0;
+  width: 16px;
+  height: 16px;
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+/* Card content */
+.education-content h3 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.education-content .institute {
+  display: block;
+  font-weight: 500;
+  color: #d1d5db;
+  margin-bottom: 4px;
+}
+
+.education-content .duration {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #9ca3af;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .education {
+    padding: 60px 6%;
+  }
+
+  .education-card {
+    padding-left: 50px;
+  }
+
+  .education-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .education-card {
+    padding-left: 40px;
+  }
+
+  .education-title {
+    font-size: 1.8rem;
+  }
+
+  .education-content h3 {
+    font-size: 1.1rem;
+  }
+}

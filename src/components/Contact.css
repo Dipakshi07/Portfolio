@@ -1,0 +1,105 @@
+/* Container Styling */
+.contact-section {
+  min-height: 50vh;
+  width: 50vw;
+  max-width: 700px;
+  margin: 150px auto;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #ffffff;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-radius: 20px;
+}
+
+/* Titles */
+.contact-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.contact-title .highlight {
+  color: #00ffe0;
+  font-size: 3.3rem;
+}
+
+.contact-subtitle {
+  font-size: 1.2rem;
+  color: #a0c4ff;
+  margin-bottom: 40px;
+}
+
+/* Email Link Styling */
+.email-link {
+  display: inline-block;
+  font-size: 1.5rem;
+  color: #00ffe0;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 15px 30px;
+  border: 2px solid #00ffe0;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #00ffe0;
+}
+
+.email-link:hover {
+  background: #00ffe0;
+  color: #0f2027;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00ffe0, 0 0 40px #00ffe0;
+}
+
+/* ========================= */
+/* 📱 Tablets (<= 992px) */
+/* ========================= */
+@media (max-width: 992px) {
+  .contact-section {
+    width: 80vw;
+    margin: 100px auto;
+  }
+
+  .contact-title {
+    font-size: 2.5rem;
+  }
+
+  .contact-title .highlight {
+    font-size: 2.8rem;
+  }
+
+  .email-link {
+    font-size: 1.3rem;
+  }
+}
+
+/* ========================= */
+/* 📱 Mobile (<= 600px) */
+/* ========================= */
+@media (max-width: 600px) {
+  .contact-section {
+    width: 90vw;
+    margin: 80px auto;
+    padding: 30px 15px;
+  }
+
+  .contact-title {
+    font-size: 2rem;
+  }
+
+  .contact-title .highlight {
+    font-size: 2.2rem;
+  }
+
+  .contact-subtitle {
+    font-size: 1rem;
+    margin-bottom: 25px;
+  }
+
+  .email-link {
+    font-size: 1.1rem;
+    padding: 12px 22px;
+  }
+}

@@ -1,0 +1,70 @@
+/* Footer Container */
+.footer-section {
+  background: black;
+  padding: 10px 10px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.footer-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Footer Title */
+.footer-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.footer-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #00ffe0;
+  margin: 10px auto 0 auto;
+  border-radius: 2px;
+}
+
+/* Social Icons */
+.social-icons {
+  margin: 30px 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.social-icon {
+  font-size: 2.5rem;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Individual hover effects */
+.social-icon.linkedin:hover {
+  color: #0e76a8;
+  transform: scale(1.2) rotate(-10deg);
+  text-shadow: 0 0 10px #0e76a8, 0 0 20px #0e76a8;
+}
+
+.social-icon.github:hover {
+  color: #fff;
+  transform: scale(1.2) rotate(10deg);
+  text-shadow: 0 0 10px #fff, 0 0 20px #fff;
+}
+
+.social-icon.gmail:hover {
+  color: #ea4335;
+  transform: scale(1.2) rotate(-10deg);
+  text-shadow: 0 0 10px #ea4335, 0 0 20px #ea4335;
+}
+
+/* Footer Copy */
+.footer-copy {
+  font-size: 0.9rem;
+  color: #a0c4ff;
+  margin-top: 20px;
+}

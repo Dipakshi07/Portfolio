@@ -1,0 +1,139 @@
+/* ===== Experience Section ===== */
+.experience {
+  min-height: 100vh;
+  padding: 80px 10%;
+  background: transparent; /* glassy background works with 3D elements */
+  color: #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.experience-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 50px;
+  color: #f9fafb;
+  position: relative;
+}
+
+.experience-title::after {
+  content: "";
+  width: 50%;
+  height: 4px;
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 10px;
+}
+
+/* Timeline Container */
+.experience-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  width: 100%;
+}
+
+.experience-timeline::before {
+  content: "";
+  position: absolute;
+  left: 20px;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  z-index: 1;
+  background: linear-gradient(180deg, #38bdf8, #a855f7);
+  border-radius: 2px;
+}
+
+/* Each card */
+.experience-card {
+  background-color: rgb(50, 39, 39);
+  border-radius:12px;
+  position: relative;
+  padding-left: 60px;
+  padding-bottom: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateX(10px);
+  box-shadow: 0 15px 30px rgba(56, 189, 248, 0.25);
+}
+
+/* Dot */
+.experience-dot {
+  position: absolute;
+  left: 12px;
+  top: 0;
+  width: 16px;
+  height: 16px;
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+/* Card content */
+.experience-content h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  background: linear-gradient(90deg, #38bdf8, #18052a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.experience-content .company {
+  display: block;
+  font-weight: 500;
+  color: #d1d5db;
+  margin-bottom: 4px;
+  font-size: larger;
+}
+
+.experience-content .duration {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #fdfeff;
+  margin-bottom: 10px;
+}
+
+.experience-content .description {
+  color: #d1d5db;
+  line-height: 1.6;
+  font-size: larger;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .experience {
+    padding: 60px 6%;
+  }
+
+  .experience-card {
+    padding-left: 50px;
+  }
+
+  .experience-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .experience-card {
+    padding-left: 40px;
+  }
+
+  .experience-title {
+    font-size: 1.8rem;
+  }
+
+  .experience-content h3 {
+    font-size: 1.1rem;
+  }
+}
